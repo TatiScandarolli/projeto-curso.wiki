@@ -1,15 +1,15 @@
 ## Criando branch
 
-Inicialmente utilizamos o seguinte comando para criarmos um branch e acessá-la:
+Inicialmente utilizamos o seguinte comando para criarmos um branch e acessá-la
 `git checkout -b "nome-da-branch"`
 
 Após realizar alterações em um ou mais arquivos, utilizar o comando `git add .`
 
 Para confirmar as alterações, pode utilizar o comando `git status`, vai exibir os arquivos alterados na cor verde.
 
-Assim podemos fazer o commit inserindo sempre um breve comentário da alteração: `git commit -m "comentário de alteração aqui"`
+Assim podemos fazer o commit inserindo sempre um breve comentário da alteração `git commit -m "comentário de alteração aqui"`
 
-Feito isso, precisamos subir as alterações da branch para o remoto: `git push origin nome-da-branch`
+Feito isso, precisamos subir as alterações da branch para o remoto `git push origin nome-da-branch`
 
 
 ## Abrir uma pull request
