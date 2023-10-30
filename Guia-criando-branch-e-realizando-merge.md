@@ -1,6 +1,6 @@
 ## Criando branch
 
-Inicialmente utilizamos o seguinte comando para criarmos um branch e acessá-la
+Inicialmente utilizamos o seguinte comando para criarmos uma branch e acessá-la
 `git checkout -b "nome-da-branch"`
 
 Após realizar alterações em um ou mais arquivos, utilizar o comando `git add .`
